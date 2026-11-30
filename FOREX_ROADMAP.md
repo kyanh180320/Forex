@@ -92,7 +92,7 @@ Mỗi giai đoạn lắp thêm 1 mảnh vào file `TRADING_PLAN.md`:
 - **Quy tắc cứng:** nến chỉ hợp lệ khi nằm tại vùng S/R đã xác định trước. Nến cùng mẫu giữa khoảng trống = bỏ qua.
 - **Bài tập:** chụp 5 nến đẹp tại vùng quan trọng + 5 nến cùng mẫu nằm giữa khoảng trống; so sánh kết quả sau đó; ghi rõ với từng nến "được phép vào lệnh không? Vì sao?"
 
-### 3.4b. Liquidity — Thanh khoản & Stop Hunt
+### 3.4b. Liquidity — Thanh khoản & Stop Hunt ✅ *(Đã hoàn thành)*
 - **Lý thuyết:** giá thường đi săn thanh khoản (stop loss đám đông) trước khi chạy thật; Equal Highs/Equal Lows = ổ thanh khoản hay bị quét; Inducement (dụ vào lệnh rồi quét); bản chất false breakout chính là liquidity sweep.
 - **Không cần học:** order block, FVG, ICT đầy đủ — giữ đơn giản.
 - **Bài tập:** tìm 3 ví dụ Equal High/Low bị quét trên chart quá khứ; xác định giá quét xong đi đâu.
