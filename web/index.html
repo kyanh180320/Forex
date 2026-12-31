@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forex Price Action Lab — Học theo lộ trình</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-dot"></div>
+        <div>
+          <div class="brand-title">Price Action Lab</div>
+          <div class="brand-sub">Lộ trình Forex 7 giai đoạn</div>
+        </div>
+      </div>
+
+      <div class="progress-card">
+        <div class="progress-header">
+          <span>Tiến độ lộ trình</span>
+          <span id="progress-text">0 / 24 bài</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progress-bar-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="quick-tools">
+        <button class="tool-btn active" data-mode="lesson" id="nav-mode-lesson">📚 Học theo bài</button>
+        <button class="tool-btn" data-mode="challenge" id="nav-mode-challenge">🔥 Thực chiến</button>
+        <button class="tool-btn" data-mode="replay" id="nav-mode-replay">⏪ Bar Replay</button>
+        <button class="tool-btn" data-mode="calc" id="nav-mode-calc">🧮 Tính Lot & R:R</button>
+        <button class="tool-btn" data-mode="plan" id="nav-mode-plan" style="grid-column: span 2;">📝 Trading Plan (TRADING_PLAN.md)</button>
+      </div>
+
+      <nav class="curriculum-nav" id="curriculum-nav"></nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menu-toggle" title="Mở/đóng menu">☰</button>
+          <div>
+            <div class="breadcrumb" id="topbar-stage">Giai đoạn 3 • Price Action</div>
+            <h1 class="page-title" id="topbar-title">3.5. ATR (độ biến động) & đặt SL</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="safety-pill" title="Luôn tập trên demo trước">🛡️ Demo First • Rủi ro 1–2%</span>
+          <button class="btn btn-outline" id="btn-prev-lesson">← Bài trước</button>
+          <button class="btn btn-success" id="btn-toggle-complete">✓ Đánh dấu đã xong</button>
+          <button class="btn btn-primary" id="btn-next-lesson">Bài tiếp →</button>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace">
+        <!-- Dynamic view rendered by app.js -->
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "forex-price-action-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node web/server.mjs",
+    "start": "node web/server.mjs"
+  }
+}
